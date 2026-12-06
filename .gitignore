@@ -1,0 +1,23 @@
+# Puzzle inputs: Advent of Code asks that these are not shared publicly
+input.txt
+**/input.txt
+
+# Session cookie used by the helper to download inputs
+.aoc_session
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

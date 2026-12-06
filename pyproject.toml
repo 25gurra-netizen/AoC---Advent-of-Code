@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aoc-helper"
+version = "0.1.0"
+description = "Helpers for my Advent of Code solutions"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["aoc_helper"]
