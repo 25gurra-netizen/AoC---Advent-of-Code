@@ -37,7 +37,7 @@ def _download(year: int, day: int) -> str:
         f"https://adventofcode.com/{year}/day/{day}/input",
         headers={
             "Cookie": f"session={_session_cookie()}",
-            "User-Agent": "github.com/<your-username>/aoc (personal helper script)",
+            "User-Agent": "github.com/25gurra-netizen/aoc (personal helper script)",
         },
     )
     with urllib.request.urlopen(req) as resp:
